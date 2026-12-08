@@ -1,66 +1,135 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=30&duration=1&pause=100000&color=E6EDF3&center=true&vCenter=true&repeat=false&width=500&height=50&lines=Yhago+Felipe" alt="Yhago Felipe" />
+<h1>Yhago Felipe</h1>
 
-**Full Stack Developer | Back-end Focus**
+Desenvolvedor Full Stack com foco em back-end.<br/>
+Pego processo manual e sistema que não conversa com outro e transformo em software que a empresa consegue usar e fazer crescer.
 
-`TypeScript` · `Node.js` · `NestJS` · `Next.js` · `PostgreSQL` · ERP Integrations & Automation
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2800&pause=1200&color=8B949E&center=true&vCenter=true&width=560&lines=APIs+para+%2B23+projetos+de+clientes;4%2B+ERPs+integrados+em+produ%C3%A7%C3%A3o;Automa%C3%A7%C3%A3o+antes+da+escala" alt="Resumo" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&lines=Antes+de+escalar%2C+automatize+o+que+ainda+%C3%A9+manual.;Regra+de+neg%C3%B3cio+n%C3%A3o+pertence+ao+framework.;O+dado+errado+morre+na+entrada.;O+schema+%C3%A9+a+decis%C3%A3o+mais+cara+do+projeto." alt="Como eu trabalho" />
 
-Hortolândia, SP · Português nativo · Inglês avançado
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-yhagofelipe-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yhagofelipe/)
 [![Portfólio](https://img.shields.io/badge/Portfólio-acessar-161b22?style=flat-square&logo=vercel&logoColor=white)](https://portfoliodev-yhagofelipe.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-yhagofelipe-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yhagofelipe/)
 [![Email](https://img.shields.io/badge/Email-yhago.felipe.teles@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white)](mailto:yhago.felipe.teles@gmail.com)
 
 </div>
 
 <br/>
 
+```text
+yhago@portfolio
+---------------
+Nome      Yhago Felipe Rocha Teles
+Cargo     Desenvolvedor Full Stack, com foco em back-end
+Local     Hortolândia, São Paulo, Brasil
+Agora     Freecook Brasil, cuidando de toda a tecnologia da empresa
+Stack     TypeScript, Node.js, NestJS, Next.js, PostgreSQL
+Estudo    Engenharia de Software (Estácio) e inglês (Mackenzie)
+Idiomas   Português nativo, inglês avançado
+```
+
+<br/>
+
 ## Sobre
 
-Me chamo Yhago Felipe, tenho dois técnicos em Desenvolvimento de Sistemas e Bacharel em Engenheiro de Software, **full stack**, com a maior parte da minha experiência no **back-end**. Meu trabalho é pegar processos manuais e sistemas que não conversam entre si e transformar tudo isso em software que a empresa ou o cliente consiga utilizar e fazer crescer.
+Comecei no time de Cibersegurança do Grupo EMS, escrevendo automações em Python que cortaram 40% do tempo gasto com tarefas manuais. Foi ali que surgiu a regra que sigo até hoje: **antes de escalar um processo, automatize o que ainda é manual.**
 
-Comecei minha carreira no time de Cibersegurança de uma indústria farmacêutica, criando automações em Python que reduziram em **40%** o tempo gasto em operações manuais. Foi ali que surgiu uma regra que sigo até hoje, **antes de escalar um processo, automatize o que ainda é manual.**
+Depois disso passei por uma consultoria que atende indústrias e por uma software house onde desenvolvi o back-end de 23 projetos de clientes. Hoje cuido de toda a tecnologia da Freecook Brasil, onde construí do zero a plataforma que vai do pedido no e-commerce até a nota fiscal no ERP.
 
-Desde então, desenvolvi o back-end de **mais de 23 projetos**, com APIs REST bem estruturadas, regras de negócio desenhadas de ponta a ponta, autenticação e controle de acesso por perfil. Já desenvolvi do zero sistemas que gerenciam toda a operação de uma empresa, desde a compra no e-commerce até a emissão da nota fiscal no ERP, além de conduzir migrações de ERP e banco de dados sem interromper a operação.
-
-Tenho experiência com integrações de ERPs como **OMIE, ERPFLEX, Datasul/TOTVS e Bling**, automações com **n8n** e cuido da minha própria infraestrutura, servidores VPS Linux com **Docker, Nginx** como proxy reverso, SSL, Cloudflare, armazenamento em **AWS S3**, backups automatizados e pipelines de **CI/CD**.
-
-Gosto de compartilhar o que sei e, mais ainda, de estar perto de pessoas que gostam de compartilhar conhecimento e explicar como fazem as coisas. Trabalho desde o levantamento de requisitos, junto à empresa ou ao cliente, até a entrega final, com sistemas publicados na web e também com possibilidade de acesso mobile. A maioria dos projetos foi desenvolvida utilizando Scrum, Kanban ou rotinas de dailies e weeklies para alinhamento.
-
-Como dito, minha formação inclui Bacharelado em Engenharia de Software e dois cursos técnicos em Desenvolvimento de Sistemas, pelo SENAI e pela ETEC. Sou bolsista integral em um programa de inglês do Mackenzie, no qual fui aprovado por meio de uma parceria com a Microsoft e o SENAI. Também possuo diversas certificações nas áreas de desenvolvimento, Data Science, Cloud, DevOps, bancos de dados, BI, UI/UX, IA e Microsoft Azure.
+Trabalho do levantamento de requisito, conversando com quem vai usar o sistema, até o deploy. E gosto de estar perto de quem compartilha conhecimento e explica como faz as coisas.
 
 <br/>
 
 <div align="center">
 
-| +23 | +40% | +4 | +23 |
+| 23+ | 90% | 40% | 4 |
 |:---:|:---:|:---:|:---:|
-| projetos de clientes<br/>com APIs em produção | menos tempo em<br/>operações manuais | ERPs integrados<br/>Bling, OMIE, ERPFLEX, Datasul | certificados<br/>concluídos |
+| projetos com back-end<br/>em Node.js e NestJS | mais rápido, o novo<br/>e-commerce da Freecook | menos tempo em<br/>operações manuais | ERPs integrados<br/>em produção |
 
 </div>
 
 <br/>
 
+## Stack
+
+<table>
+<tr>
+<td width="140"><b>Linguagens</b></td>
+<td><img src="https://skillicons.dev/icons?i=ts,js,py,php,html,css" /></td>
+</tr>
+<tr>
+<td><b>Back-end</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,redis,fastapi,flask" /><br/>
+<sub>TypeORM · Zod · Swagger · BullMQ · APIs REST</sub>
+</td>
+</tr>
+<tr>
+<td><b>Front-end</b></td>
+<td><img src="https://skillicons.dev/icons?i=nextjs,react,angular,redux,vite,tailwind" /></td>
+</tr>
+<tr>
+<td><b>Bancos de dados</b></td>
+<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase" /></td>
+</tr>
+<tr>
+<td><b>Infra e DevOps</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,cloudflare,aws,vercel" /><br/>
+<sub>VPS · Docker Compose · Amazon S3 · CI/CD · SSL</sub>
+</td>
+</tr>
+<tr>
+<td><b>Ferramentas</b></td>
+<td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,wordpress" /></td>
+</tr>
+<tr>
+<td><b>Integrações</b></td>
+<td><sub>ERPs Bling, OMIE, ERPFLEX e Datasul/TOTVS · RD Station · WooCommerce · Frenet · Stripe · PayPal</sub></td>
+</tr>
+<tr>
+<td><b>Automação e IA</b></td>
+<td><sub>n8n · Apify · Google Gemini · Streamlit</sub></td>
+</tr>
+<tr>
+<td><b>Práticas</b></td>
+<td><sub>Clean Architecture · MVC · JWT e RBAC · Multitenancy · Scrum · Kanban</sub></td>
+</tr>
+</table>
+
+<br/>
+
 ## Experiência
 
-**Freecook Brasil · Desenvolvedor de Software Full-Stack · mar. 2026 até hoje · Campinas, SP**
+### Freecook Brasil
+<sub>Desenvolvedor Full Stack · CLT · mar. 2026 até hoje · Campinas, SP</sub>
 
-Responsável pela arquitetura e evolução técnica de todo o ecossistema de TI da empresa, com foco em performance, escalabilidade e automação de processos. Arquitetei e construí do zero a plataforma digital que sustenta a operação de ponta a ponta, do pedido no e-commerce até a baixa no estoque, loja virtual, painel administrativo, portal comercial e site institucional em um sistema único. Conduzi a saída do legado em WordPress para uma stack proprietária em Next.js, NestJS e TypeScript, definindo padrões de código, estrutura de API e estratégia de migração sem interromper a operação. Desenvolvimento back-end em PHP/MySQL para o e-commerce legado durante a transição, com módulos e integrações sob medida. Arquitetura de automações via n8n, orquestrando fluxos entre ERP, CRM e sistemas internos. Migração de integração de ERP legado (ERPFLEX) para ERP atual (OMIE), garantindo consistência de estoque, pedidos e clientes. Armazenamento de arquivos via Amazon S3 com presigned URLs e gestão de infraestrutura própria (VPS, Docker, Nginx, SSL) com backups automatizados. Integração com gateways de pagamento, APIs REST e sistemas de logística (FRENET).
+- Construí do zero a plataforma que sustenta a operação inteira: loja virtual, painel administrativo, portal comercial e site institucional num sistema só, do pedido até a baixa no estoque.
+- Tirei a empresa do WordPress para Next.js, NestJS e TypeScript sem parar as vendas. O novo e-commerce ficou **90% mais rápido** que a loja antiga.
+- Migrei a integração de ERP do ERPFLEX para o OMIE com estoque, pedidos e clientes rodando no meio do caminho.
+- Filas com Redis e BullMQ, automações com n8n entre ERP, CRM e sistemas internos, arquivos no S3 e infraestrutura própria em VPS com Docker e Nginx.
 
-**CroSoften · Desenvolvedor de Software Back-End · jan. 2026 a ago. 2026 · remoto**
+### CroSoften Tecnologia
+<sub>Desenvolvedor Back-end · PJ · jan. a ago. 2026 · remoto</sub>
 
-PJ, meio período com Freecook Brasil. Desenvolvimento e manutenção de APIs RESTful escaláveis em ambiente corporativo, atendendo mais de 20 projetos de clientes diferentes simultaneamente. Arquitetura e desenvolvimento de APIs com Node.js, NestJS e TypeScript, aplicando Clean Architecture para garantir manutenibilidade e escalabilidade em projetos de longo prazo. Implementação de regras de negócio complexas, autenticação/autorização e integração com múltiplas APIs externas. Documentação técnica completa via Swagger, viabilizando consumo simultâneo por aplicações mobile (iOS) e front-end (Angular). Atuação direta com clientes no levantamento de requisitos e definição de escopo técnico, traduzindo necessidades de negócio em arquitetura de sistema. Gerenciamento de múltiplas demandas concorrentes com foco em entregas contínuas e qualidade de código, dentro de metodologias ágeis (Scrum/Kanban). Projetos entregues em domínios variados, agronegócio (Vitrine do Campo), saúde (Cardio Shop), gestão financeira (SAFE/ERICA) e logística (Ships Manager), e entre outros.
+- Back-end de **23 projetos de clientes**, com Node.js, NestJS, TypeScript e Clean Architecture.
+- APIs documentadas no Swagger, consumidas ao mesmo tempo por apps iOS e front-ends em Angular.
+- Levantamento de requisito direto com o cliente. Alguns dos projetos: Vitrine do Campo, 2Clicks, Minha Revenda, Cupom Clube, Cardio Shop, SAFE/ERICA e Ships Manager.
 
-**DBS System Consultoria · Desenvolvedor de Software Full-Stack · set. 2025 a dez. 2025 · remoto**
+### DBS System Consultoria
+<sub>Desenvolvedor Full Stack · PJ · set. a dez. 2025 · remoto</sub>
 
-Modernização de aplicações corporativas legadas para ambiente industrial, com foco em integração de sistemas e substituição de fluxos manuais por APIs automatizadas. Reconstrução de integrações com o ERP Datasul (TOTVS), substituindo trocas manuais de dados por consumo direto de API, reduzindo risco de inconsistência entre sistemas. Desenvolvimento de APIs RESTful em PHP e Node.js, com persistência em MySQL e PostgreSQL, para suportar as novas integrações. Reconstrução de interfaces legadas com Next.js e TypeScript, modernizando a experiência sem interromper a operação em produção. Levantamento técnico de requisitos junto à equipe de negócio, identificando gargalos na aplicação legada e propondo arquitetura de substituição. Entrega de projeto de escopo fechado em 4 meses, com autonomia total sobre decisões técnicas e cronograma.
+- Troquei a troca manual de dados com o Datasul (TOTVS) por integração direta via API, para clientes como NG Metalúrgica e Pronutrition.
+- APIs em PHP e Node.js e telas legadas refeitas em Next.js, sem parar a produção. Escopo fechado entregue em 4 meses.
 
-**Grupo EMS · Jovem Aprendiz em TI · jan. 2025 a set. 2025 · Hortolândia, SP**
+### Grupo EMS
+<sub>Jovem Aprendiz em TI, Cibersegurança · CLT · jan. a set. 2025 · Hortolândia, SP</sub>
 
-Primeira experiência corporativa, atuando em uma equipe de cibersegurança com foco em automação de processos internos e proteção de dados. Desenvolvi aplicações internas utilizando Python (Streamlit, FastAPI, Flask) para atender a necessidades específicas do departamento de segurança. Criei automações que reduziram em 40% o tempo dedicado a operações manuais, meu primeiro contato prático com a filosofia de "automatizar antes de escalar", a qual sigo adotando até hoje. Estruturei pipelines de CI/CD básicos para a execução e o monitoramento contínuo dessas automações. Integrei diversos bancos de dados (Supabase, Firebase, PostgreSQL, MySQL) para consolidar fluxos de dados entre sistemas. Prestei suporte a práticas de segurança da informação, com ênfase no tratamento adequado de dados sensíveis.
+- Aplicações internas em Python (Streamlit, FastAPI, Flask) e automações que reduziram em **40%** o trabalho manual do time.
+- Pipelines simples de CI/CD e integração entre Supabase, Firebase, PostgreSQL e MySQL.
 
 <br/>
 
@@ -71,17 +140,21 @@ Primeira experiência corporativa, atuando em uma equipe de cibersegurança com 
 <td width="50%" valign="top">
 
 **SafetyKeeper**<br/>
-<sub>Gestão de SST · Freelance · cliente JCFireWall</sub>
+<sub>Gestão de SST · Freelance · JCFireWall</sub>
 
-O controle de conformidade ficava em planilhas, sem separação entre empresas e sem histórico de alterações. Entreguei um sistema multiempresa com isolamento de dados por cliente, permissões por perfil e trilha de auditoria.
+A conformidade de vários clientes corporativos ficava em planilha. Virou um sistema multiempresa com dados isolados por cliente, permissão por perfil e trilha de auditoria para a fiscalização.
+
+<sub>`NestJS` `Next.js` `PostgreSQL` `RBAC` `Multitenancy` `Docker`</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **CUBE**<br/>
-<sub>Análise política · Freelance · cliente CUBE Inteligência</sub>
+<sub>Inteligência política · Freelance · CUBE Inteligência</sub>
 
-Plataforma que acompanha em tempo real o que a mídia publica sobre temas e figuras políticas, mede o sentimento com IA e mostra tudo em dashboards preparados para os picos de acesso do período eleitoral.
+Monitora em tempo real o que sai sobre temas e figuras políticas, classifica o sentimento com IA e mostra tudo em painéis preparados para o pico eleitoral.
+
+<sub>`React` `Node.js` `Prisma` `PostgreSQL` `Gemini` `Apify` `PM2`</sub>
 
 </td>
 </tr>
@@ -89,17 +162,21 @@ Plataforma que acompanha em tempo real o que a mídia publica sobre temas e figu
 <td width="50%" valign="top">
 
 **Raquel Ribeiro Advocacia**<br/>
-<sub>Landing page · Freelance · <a href="https://raquel-ribeiro-advocacia-psi.vercel.app">Ver online</a></sub>
+<sub>Landing page · Freelance · <a href="https://raquel-ribeiro-advocacia-psi.vercel.app">ver no ar</a></sub>
 
-Página pensada para aparecer no Google e converter contato pelo WhatsApp. Lighthouse acima de 95 em todas as categorias e carregamento principal abaixo de 2,5 s.
+Página para aparecer no Google e levar o contato para o WhatsApp. Lighthouse acima de 95 em todas as categorias e LCP abaixo de 2,5 s.
+
+<sub>`React` `TypeScript` `Vite` `Tailwind` `Vercel`</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **SGI Treinamentos & Assessoria**<br/>
-<sub>Site institucional · Freelance · <a href="https://sgitreinamentosassessoria.com">Ver online</a></sub>
+<sub>Site institucional · Freelance · <a href="https://sgitreinamentosassessoria.com">ver no ar</a></sub>
 
-Tema próprio que a equipe consegue atualizar sozinha, formulário de contato protegido e deploy automático com possibilidade de rollback.
+Tema próprio que a equipe atualiza sozinha, formulários protegidos contra CSRF e XSS e deploy automático com rollback.
+
+<sub>`PHP` `WordPress` `MySQL` `Sass`</sub>
 
 </td>
 </tr>
@@ -107,51 +184,49 @@ Tema próprio que a equipe consegue atualizar sozinha, formulário de contato pr
 <td width="50%" valign="top">
 
 **Cyberbot**<br/>
-<sub>Assistente de cibersegurança · projeto em equipe · Grupo EMS · <a href="https://github.com/rafafrd/Cyberbot">Ver código</a></sub>
+<sub>Cibersegurança · Equipe Grupo EMS · <a href="https://github.com/rafafrd/Cyberbot">ver código</a></sub>
 
-Chatbot que responde dúvidas de segurança, gera e avalia senhas e simula ataques de phishing para treinamento.
+Chatbot de dúvidas de segurança, gerador e verificador de senhas e simulador educativo de phishing, feito em quatro desenvolvedores.
+
+<sub>`Python` `PLN` `Streamlit`</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **MundoPet**<br/>
-<sub>Marketplace pet · TCC da ETEC · <a href="https://github.com/yyhago/pet-marketplace-etec">Ver código</a></sub>
+<sub>TCC da ETEC · <a href="https://github.com/yyhago/pet-marketplace-etec">ver código</a></sub>
 
-Marketplace que mostra pet shops próximos no mapa, com carrinho, cadastro e pagamento.
+Marketplace que junta vários pet shops numa plataforma só, com mapa dos mais próximos, carrinho e pagamento.
+
+<sub>`Node.js` `Express` `MongoDB` `React` `Redux` `PayPal`</sub>
 
 </td>
 </tr>
 </table>
 
-<sub>Boa parte dos projetos de clientes é privada ou está sob NDA. Mais detalhes no <a href="https://portfoliodev-yhagofelipe.vercel.app/">portfólio</a>.</sub>
+<sub>Projeto de cliente fica em repositório privado, por contrato. As telas e os detalhes de cada um estão no <a href="https://portfoliodev-yhagofelipe.vercel.app/">portfólio</a>.</sub>
 
 <br/>
 
 ## Formação
 
-<table>
-<tr><th align="left" width="38%">Curso</th><th align="left">Instituição</th><th nowrap>Período</th><th nowrap>Situação</th></tr>
-<tr><td>Inglês, Programa Cidadão Pró-Mundo</td><td>Universidade Presbiteriana Mackenzie</td><td nowrap>2025 - 2030</td><td nowrap>Em andamento</td></tr>
-<tr><td>Bacharelado em Engenharia de Software</td><td>Centro Universitário Estácio de Sá</td><td nowrap>2025 - 2028</td><td nowrap>Em andamento</td></tr>
-<tr><td>Técnico em Desenvolvimento de Sistemas</td><td>SENAI Dr. Celso Charuri</td><td nowrap>2025</td><td nowrap>Concluído</td></tr>
-<tr><td>Técnico em Desenvolvimento de Sistemas com Ensino Médio</td><td>ETEC Hortolândia</td><td nowrap>2022 - 2024</td><td nowrap>Concluído</td></tr>
-</table>
+| Curso | Instituição | Período |
+|:--|:--|:--:|
+| Bacharelado em Engenharia de Software | Estácio | 2025 - 2028 |
+| Inglês, Programa Cidadão Pró-Mundo | Mackenzie | 2025 - 2030 |
+| Técnico em Desenvolvimento de Sistemas | SENAI Dr. Celso Charuri | 2025 |
+| Técnico em Desenvolvimento de Sistemas com Ensino Médio | ETEC Hortolândia | 2022 - 2024 |
 
-<sub>A bolsa do Mackenzie veio de um programa da Microsoft com o SENAI Sumaré. Fui um dos 20 alunos aprovados na prova de seleção.</sub>
-
-<br/>
-
-## Certificados
+<sub>A bolsa integral do Mackenzie veio de um concurso da Microsoft com o SENAI Sumaré. Fui um dos 20 aprovados da região.</sub>
 
 <details>
-<summary><b>Ver os 23 certificados</b></summary>
+<summary><b>Certificados (23)</b></summary>
 <br/>
 
-**Microsoft Azure**
+**Microsoft Azure, cursos preparatórios**
 - AZ-900, Implantação de Serviços em Nuvem · SENAI São Paulo · mar. 2025
-- AI-900, Implantação de Serviços de Inteligência Artificial em Nuvem · SENAI São Paulo · jun. 2025
+- AI-900, Serviços de Inteligência Artificial em Nuvem · SENAI São Paulo · jun. 2025
 - SC-900, Fundamentos de Segurança em Nuvem · SENAI São Paulo · jun. 2025
-- Microsoft AI for Tech, Azure Databricks · DIO · abr. 2025
 
 **Desenvolvimento**
 - Full Stack Web com Node, JavaScript e TypeScript 2026 · Udemy · ago. 2026
@@ -159,26 +234,27 @@ Marketplace que mostra pet shops próximos no mapa, com carrinho, cadastro e pag
 - Formação JavaScript Developer · DIO · set. 2024
 - Formação PHP Experience · DIO · fev. 2024
 - Formação Lógica de Programação · DIO · fev. 2024
-- Oracle APEX Foundations · Oracle · mar. 2025
 
-**Python e Dados**
-- Python para Análise de Dados e Data Science, nível intermediário · Data Science Academy · jul. 2025
-- Python para Análise de Dados e Data Science, nível básico · Data Science Academy · jul. 2025
-- Python para Análise de Dados e Data Science, nível introdutório · Data Science Academy · jul. 2025
+**Python e Data Science**
+- Python para Análise de Dados e Data Science, níveis introdutório, básico e intermediário · Data Science Academy · jul. 2025
 - Programação em Python · SENAI São Paulo · jun. 2025
 - Fundamentos do Python · SENAI São Paulo · mar. 2025
 - Python Essentials 1 · Cisco · mar. 2025
+
+**Cloud e DevOps**
+- Microsoft AI for Tech, Azure Databricks · DIO · abr. 2025
+- Formação Linux Fundamentals · DIO · fev. 2024
+
+**Banco de dados e BI**
 - Banco de Dados para Data Science · SENAI São Paulo · jun. 2025
 - Microsoft Power BI · SENAI São Paulo · jan. 2025
-
-**Infraestrutura**
-- Formação Linux Fundamentals · DIO · fev. 2024
+- Oracle APEX Foundations · Oracle · mar. 2025
 
 **UX e UI**
 - Design UX e UI · SENAI São Paulo · abr. 2025
 - Formação UX Designer · DIO · jul. 2024
 
-**IA e Inovação**
+**IA e inovação**
 - Inteligências Artificiais Generativas Aplicadas à Programação · SENAI São Paulo · jun. 2025
 - Soluções Integradas com IoT · SENAI São Paulo · jun. 2025
 
@@ -186,22 +262,9 @@ Marketplace que mostra pet shops próximos no mapa, com carrinho, cadastro e pag
 
 <br/>
 
-## Atividade
+## Vamos conversar?
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yyhago/yyhago/output/github-snake-dark.svg" />
-  <img alt="Contribuições" src="https://raw.githubusercontent.com/yyhago/yyhago/output/github-snake.svg" />
-</picture>
-
-</div>
-
-<br/>
-
-## Contato
-
-Estou aberto a novas oportunidades e projetos, principalmente os que envolvem integração entre sistemas, automação e APIs. O jeito mais rápido de falar comigo é pelo LinkedIn ou por email.
+Se você é recrutador, tem um projeto em mente ou quer trocar uma ideia sobre arquitetura e automação, é só chamar. O caminho mais rápido é o LinkedIn ou o email.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yhagofelipe-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yhagofelipe/)
 [![Email](https://img.shields.io/badge/Email-yhago.felipe.teles@gmail.com-161b22?style=flat-square&logo=gmail&logoColor=white)](mailto:yhago.felipe.teles@gmail.com)
