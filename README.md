@@ -5,11 +5,7 @@
 Desenvolvedor Full Stack com foco em back-end.<br/>
 Pego processo manual e sistema que não conversa com outro e transformo em software que a empresa consegue usar e fazer crescer.
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&lines=Antes+de+escalar%2C+automatize+o+que+ainda+%C3%A9+manual.;Regra+de+neg%C3%B3cio+n%C3%A3o+pertence+ao+framework.;O+dado+errado+morre+na+entrada.;O+schema+%C3%A9+a+decis%C3%A3o+mais+cara+do+projeto." alt="Como eu trabalho" />
-
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=1500&color=8B949E&center=true&vCenter=true&width=600&height=28&lines=Antes+de+escalar%2C+automatize+o+que+ainda+%C3%A9+manual.;Regra+de+neg%C3%B3cio+n%C3%A3o+pertence+ao+framework.;O+dado+errado+morre+na+entrada.;O+schema+%C3%A9+a+decis%C3%A3o+mais+cara+do+projeto." alt="Como eu trabalho" />
 
 [![Portfólio](https://img.shields.io/badge/Portfólio-acessar-161b22?style=flat-square&logo=vercel&logoColor=white)](https://portfoliodev-yhagofelipe.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-yhagofelipe-161b22?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yhagofelipe/)
@@ -55,50 +51,18 @@ Trabalho do levantamento de requisito, conversando com quem vai usar o sistema, 
 
 ## Stack
 
-<table>
-<tr>
-<td width="140"><b>Linguagens</b></td>
-<td><img src="https://skillicons.dev/icons?i=ts,js,py,php,html,css" /></td>
-</tr>
-<tr>
-<td><b>Back-end</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,prisma,redis,fastapi,flask" /><br/>
-<sub>TypeORM · Zod · Swagger · BullMQ · APIs REST</sub>
-</td>
-</tr>
-<tr>
-<td><b>Front-end</b></td>
-<td><img src="https://skillicons.dev/icons?i=nextjs,react,angular,redux,vite,tailwind" /></td>
-</tr>
-<tr>
-<td><b>Bancos de dados</b></td>
-<td><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase" /></td>
-</tr>
-<tr>
-<td><b>Infra e DevOps</b></td>
-<td>
-<img src="https://skillicons.dev/icons?i=linux,bash,docker,nginx,cloudflare,aws,vercel" /><br/>
-<sub>VPS · Docker Compose · Amazon S3 · CI/CD · SSL</sub>
-</td>
-</tr>
-<tr>
-<td><b>Ferramentas</b></td>
-<td><img src="https://skillicons.dev/icons?i=git,github,postman,figma,wordpress" /></td>
-</tr>
-<tr>
-<td><b>Integrações</b></td>
-<td><sub>ERPs Bling, OMIE, ERPFLEX e Datasul/TOTVS · RD Station · WooCommerce · Frenet · Stripe · PayPal</sub></td>
-</tr>
-<tr>
-<td><b>Automação e IA</b></td>
-<td><sub>n8n · Apify · Google Gemini · Streamlit</sub></td>
-</tr>
-<tr>
-<td><b>Práticas</b></td>
-<td><sub>Clean Architecture · MVC · JWT e RBAC · Multitenancy · Scrum · Kanban</sub></td>
-</tr>
-</table>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,py,php,nodejs,nestjs,express,prisma,redis,nextjs,react,angular,tailwind,postgres,mysql,mongodb,docker,nginx,linux,aws,cloudflare&perline=10" width="520" />
+
+<br/><br/>
+
+<sub><b>Também no dia a dia</b> · FastAPI · Flask · Zod · Swagger · TypeORM · BullMQ · Supabase · Firebase · Amazon S3 · CI/CD</sub><br/>
+<sub><b>Integrações</b> · Bling · OMIE · ERPFLEX · Datasul/TOTVS · RD Station · WooCommerce · Frenet · Stripe · PayPal</sub><br/>
+<sub><b>Automação e IA</b> · n8n · Apify · Google Gemini · Streamlit</sub><br/>
+<sub><b>Práticas</b> · Clean Architecture · JWT e RBAC · Multitenancy · Scrum · Kanban</sub>
+
+</div>
 
 <br/>
 
