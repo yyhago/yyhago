@@ -158,7 +158,7 @@ Chatbot de dúvidas de segurança, gerador e verificador de senhas e simulador e
 <td width="50%" valign="top">
 
 **MundoPet**<br/>
-<sub>TCC da ETEC · <a href="https://github.com/yyhago/pet-marketplace-etec">ver código</a></sub>
+<sub>TCC da ETEC · <a href="https://tcc-mundo-pet-web.vercel.app">ver no ar</a> · <a href="https://github.com/yyhago/pet-marketplace-etec">ver código</a></sub>
 
 Marketplace que junta vários pet shops numa plataforma só, com mapa dos mais próximos, carrinho e pagamento.
 
