@@ -176,8 +176,8 @@ Marketplace que junta vários pet shops numa plataforma só, com mapa dos mais p
 
 | Curso | Instituição | Período |
 |:--|:--|:--:|
-| Bacharelado em Engenharia de Software | Estácio | 2025 - 2028 |
-| Inglês, Programa Cidadão Pró-Mundo | Mackenzie | 2025 - 2030 |
+| Bacharelado em Engenharia de Software (em andamento) | Estácio | 2025 - 2028 |
+| Inglês, Programa Cidadão Pró-Mundo (em andamento) | Mackenzie | 2025 - 2030 |
 | Técnico em Desenvolvimento de Sistemas | SENAI Dr. Celso Charuri | 2025 |
 | Técnico em Desenvolvimento de Sistemas com Ensino Médio | ETEC Hortolândia | 2022 - 2024 |
 
