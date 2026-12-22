@@ -168,7 +168,8 @@ Marketplace que junta vários pet shops numa plataforma só, com mapa dos mais p
 </tr>
 </table>
 
-<sub>Projeto de cliente fica em repositório privado, por contrato. As telas e os detalhes de cada um estão no <a href="https://portfoliodev-yhagofelipe.vercel.app/">portfólio</a>.</sub>
+<sub>Projeto de cliente fica em repositório privado, por contrato. As telas e os detalhes de cada um estão no <a href="https://portfoliodev-yhagofelipe.vercel.app/">portfólio</a>.</sub><br/>
+<sub>Meus projetos de estudo com IA, em Python e Streamlit, estão nos repositórios <a href="https://github.com/yyhago/gemini-ai-chatbot">gemini-ai-chatbot</a>, <a href="https://github.com/yyhago/gemini-ai-transcriber">gemini-ai-transcriber</a>, <a href="https://github.com/yyhago/gemini-ai-audio">gemini-ai-audio</a> e <a href="https://github.com/yyhago/stability-ai-image">stability-ai-image</a>.</sub>
 
 <br/>
 
