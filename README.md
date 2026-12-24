@@ -72,22 +72,23 @@ Trabalho do levantamento de requisito, conversando com quem vai usar o sistema, 
 ### Freecook Brasil
 <sub>Desenvolvedor Full Stack · CLT · mar. 2026 até hoje · Campinas, SP</sub>
 
-- Construí do zero a plataforma que sustenta a operação inteira: loja virtual, painel administrativo, portal comercial e site institucional num sistema só, do pedido até a baixa no estoque.
+- Construí do zero a plataforma que sustenta a operação inteira: loja virtual, painel administrativo, portal comercial e site institucional num sistema só, do pedido à emissão da nota fiscal e à baixa no estoque.
 - Tirei a empresa do WordPress para Next.js, NestJS e TypeScript sem parar as vendas. O novo e-commerce ficou **100% mais rápido** que a loja antiga.
 - Migrei a integração de ERP do ERPFLEX para o OMIE com estoque, pedidos e clientes rodando no meio do caminho.
-- Filas com Redis e BullMQ, automações com n8n entre ERP, CRM e sistemas internos, arquivos no S3 e infraestrutura própria em VPS com Docker e Nginx.
+- Filas com Redis e BullMQ, automações com n8n entre ERP, CRM e sistemas internos, arquivos no S3 e infraestrutura própria em VPS com Docker, Nginx, Cloudflare e CI/CD.
 
 ### CroSoften Tecnologia
 <sub>Desenvolvedor Back-end · PJ · jan. a ago. 2026 · remoto</sub>
 
 - Back-end de **23 projetos de clientes**, com Node.js, NestJS, TypeScript e Clean Architecture.
 - APIs documentadas no Swagger, consumidas ao mesmo tempo por apps iOS e front-ends em Angular.
+- Modelagem dos bancos de dados e, em alguns projetos, as telas a partir dos protótipos no Figma.
 - Levantamento de requisito direto com o cliente. Alguns dos projetos: Vitrine do Campo, 2Clicks, Minha Revenda, Cupom Clube, Cardio Shop, SAFE/ERICA e Ships Manager.
 
 ### DBS System Consultoria
 <sub>Desenvolvedor Full Stack · PJ · set. a dez. 2025 · remoto</sub>
 
-- Troquei a troca manual de dados com o Datasul (TOTVS) por integração direta via API, para clientes como NG Metalúrgica e Pronutrition.
+- Troquei a troca manual de dados com o Datasul (TOTVS) por integração direta via API, para clientes como NG Metalúrgica e Pronutrition, e acompanhei o desenvolvimento em Progress, linguagem do ERP.
 - APIs em PHP e Node.js e telas legadas refeitas em Next.js, sem parar a produção. Escopo fechado entregue em 4 meses.
 
 ### Grupo EMS
