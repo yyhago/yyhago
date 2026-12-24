@@ -41,7 +41,7 @@ Trabalho do levantamento de requisito, conversando com quem vai usar o sistema, 
 
 <div align="center">
 
-| 23+ | 90% | 40% | 4 |
+| 23+ | 100% | 40% | 4 |
 |:---:|:---:|:---:|:---:|
 | projetos com back-end<br/>em Node.js e NestJS | mais rápido, o novo<br/>e-commerce da Freecook | menos tempo em<br/>operações manuais | ERPs integrados<br/>em produção |
 
@@ -73,7 +73,7 @@ Trabalho do levantamento de requisito, conversando com quem vai usar o sistema, 
 <sub>Desenvolvedor Full Stack · CLT · mar. 2026 até hoje · Campinas, SP</sub>
 
 - Construí do zero a plataforma que sustenta a operação inteira: loja virtual, painel administrativo, portal comercial e site institucional num sistema só, do pedido até a baixa no estoque.
-- Tirei a empresa do WordPress para Next.js, NestJS e TypeScript sem parar as vendas. O novo e-commerce ficou **90% mais rápido** que a loja antiga.
+- Tirei a empresa do WordPress para Next.js, NestJS e TypeScript sem parar as vendas. O novo e-commerce ficou **100% mais rápido** que a loja antiga.
 - Migrei a integração de ERP do ERPFLEX para o OMIE com estoque, pedidos e clientes rodando no meio do caminho.
 - Filas com Redis e BullMQ, automações com n8n entre ERP, CRM e sistemas internos, arquivos no S3 e infraestrutura própria em VPS com Docker e Nginx.
 
