@@ -57,7 +57,8 @@ Trabalho do levantamento de requisito, conversando com quem vai usar o sistema, 
 
 <br/><br/>
 
-<sub><b>Também no dia a dia</b> · FastAPI · Flask · Zod · Swagger · TypeORM · BullMQ · Supabase · Firebase · Amazon S3 · CI/CD</sub><br/>
+<sub><b>Também no dia a dia</b> · Zod · Swagger · BullMQ · Amazon S3 · CI/CD</sub><br/>
+<sub><b>Também já trabalhei com</b> · FastAPI · Flask · TypeORM · Supabase · Firebase</sub><br/>
 <sub><b>Integrações</b> · Bling · OMIE · ERPFLEX · Datasul/TOTVS · RD Station · WooCommerce · Frenet · Stripe · PayPal</sub><br/>
 <sub><b>Automação e IA</b> · n8n · Apify · Google Gemini · Streamlit</sub><br/>
 <sub><b>Práticas</b> · Clean Architecture · JWT e RBAC · Multitenancy · Scrum · Kanban</sub>
